@@ -11,10 +11,10 @@ The theme is responsible for converting these ID numbers into image URLs, and us
 ### Parameters
 
 * $postID:
- * Type: Integer
- * Description: The ID of the post/page that you are loading.
- * Default Value: null (which becomes the post ID of the current Post, if the function is called from inside the Loop)
- * Possible Values: Any valid post ID, or null.
+  * Type: Integer
+  * Description: The ID of the post/page that you are loading.
+  * Default Value: null (which becomes the post ID of the current Post, if the function is called from inside the Loop)
+  * Possible Values: Any valid post ID, or null.
 
 * $maxImages:
   * Type: Integer
@@ -23,12 +23,12 @@ The theme is responsible for converting these ID numbers into image URLs, and us
   * Possible Values: Any integer from -1 up through infinity.
 
 * $returnType:
- * Type: String
- * Description: The format of the returned image IDs.
- * Default Value: 'array'
- * Valid Values: 'array', 'string'
-  * 'array' will cause the function to return the image IDs as a PHP array.
-  * 'string' will cause the function to return the image IDs as a comma delimited string.
+  * Type: String
+  * Description: The format of the returned image IDs.
+  * Default Value: 'array'
+  * Valid Values: 'array', 'string'
+    * 'array' will cause the function to return the image IDs as a PHP array.
+    * 'string' will cause the function to return the image IDs as a comma delimited string.
 
 
 ### Examples
