@@ -14,4 +14,10 @@ For details on how to use this function, see [`get_post_gallery_ids`](https://gi
 
 By default, Featured Galleries are enabled on Posts and Pages. The plugin comes with a filter, [`fg_post_types`](https://github.com/Kelderic/featured-galleries/wiki/fg_post_types) to allow you to easily integrate featured galleries into any custom post type(s).
 
+### Customizing the Media Manager Modal
+
+The media manager modal is the popup modal that opens on the backend/admin page when users want to select images. This modal can be customized. By default, the right "Details" sidebar is hidden. However, you may wish to see it. The plugin comes with a filter, [`fg_show_sidebar`](https://github.com/Kelderic/featured-galleries/wiki/fg_show_sidebar), which will allow you to show the sidebar rather than hide it.
+
+_Note, this filter only affects the media manager modal for the Featured Galleries metabox. Other metaboxes may call the media manager as well, but those aren't affected by this plugin._
+
 ### Optional: [Customizing The MediaManager Modal](https://github.com/Kelderic/featured-galleries/wiki/Customizing-The-MediaManager-Modal)
