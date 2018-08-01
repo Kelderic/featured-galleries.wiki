@@ -8,7 +8,7 @@ This plugin create Featured Galleries in the same way that WordPress created Fea
 
 WordPress comes with `get_post_thumbnail_id()` built-in. Featured Galleries adds `get_post_gallery_ids()`. As long as it is used on a single post or page template, it doesn't need to be passed any parameters. In that case, by default, it will return a PHP array with the ID's of all images in the post's Featured Gallery. However, you can also customize the returned value to suit your needs, with up to three parameters.
 
-For details on how to use this function, see [Front-End Integration Instructions](https://github.com/Kelderic/featured-galleries/wiki/Front-End-Theme-Integration)
+For details on how to use this function, see [`get_post_thumbnail_id`](https://github.com/Kelderic/featured-galleries/wiki/get_post_thumbnail_id) docs.
 
 ### Step 2: [Working with Custom Post Types](https://github.com/Kelderic/featured-galleries/wiki/Working-with-Custom-Post-Types)
 
