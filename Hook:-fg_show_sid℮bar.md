@@ -24,12 +24,15 @@ This filter allows themes to show, rather than hide, the right sidebar on the me
 
 ### Examples
 
-    function show_featured_galleries_mediamanagermodal_sidebar( $showSidebar ) {
 
-        $showSidebar = true;
+```php
+function show_featured_galleries_mediamanagermodal_sidebar( $showSidebar ) {
 
-        return $showSidebar ;
+    $showSidebar = true;
 
-    }
+    return $showSidebar ;
 
-    add_filter( 'fg_show_sidebar', 'show_featured_galleries_mediamanagermodal_sidebar' );
+}
+
+add_filter( 'fg_show_sidebar', 'show_featured_galleries_mediamanagermodal_sidebar' );
+````
