@@ -89,4 +89,4 @@ foreach ( $galleryArray as $id ) {
 $galleryString = get_post_gallery_ids( null, -1, 'string' );
 
 echo $galleryString; // THIS WOULD ECHO SOMETHING LIKE: 34,6422,4364
-``
+```
