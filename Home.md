@@ -10,6 +10,11 @@ What you are responsible for is adding the HTML gallery code to your theme files
 
 ### Step 1: Front-End Theme Integration
 
-### Step 2: Working with Custom Post Types
+As stated above, the main responsibility of someone using Featured Galleries is to integrate it into a theme. This can be done by using the `get_post_gallery_ids()` function that is provided by the plugin. When used on a single post or page, the function will return the ID numbers of the images that are included in the Featured Gallery linked to that page.
 
-### Optional: Customizing The MediaManager Modal
+For details on how to use this function, see [Front-End Integration Instructions](https://github.com/Kelderic/featured-galleries/wiki/Front-End-Theme-Integration)
+
+### Step 2: [Working with Custom Post Types](https://github.com/Kelderic/featured-galleries/wiki/Working-with-Custom-Post-Types)
+
+
+### Optional: [Customizing The MediaManager Modal](https://github.com/Kelderic/featured-galleries/wiki/Customizing-The-MediaManager-Modal)
