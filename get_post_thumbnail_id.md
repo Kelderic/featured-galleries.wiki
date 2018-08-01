@@ -1,12 +1,14 @@
-### Instructions for Front-End Theme Integration
-
-Just like with Featured Images themes will need to call a Featured Gallery in any template file where the Featured Gallery should appear. I've tried to make this as intuitive as possible.
-
-Just like WordPress comes with `get_post_thumbnail_id()` built-in, you can use `get_post_gallery_ids()` to call the Featured Gallery. As long as it is used inside the loop, it doesn't need to be passed any parameters. In that case, by default, it will return a PHP array with the ID's of all images in the post's Featured Gallery. However, you can also customize the returned value to suit your needs, with up to three parameters.
+### Function
 
     get_post_gallery_ids( $postID, $maxImages, $returnType );
 
-**Parameters:**
+### Description
+
+`get_post_gallery_ids()` behaves nearly identically to the built-in `get_post_thumbnail_id()` function. Themes call it from single post/page templates, such as `page.php`. It returns the ID numbers for the images that are saved as the current post's Featured Gallery. These numbers can be returned as a PHP array, or as a comma-delimited string.
+
+The theme is responsible for converting these ID numbers into image URLs, and using those URLs in an HTML gallery.
+
+### Parameters
 
 * $postID:
  * Type: Integer
