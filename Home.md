@@ -10,7 +10,8 @@ WordPress comes with [`get_post_thumbnail_id()`](https://developer.wordpress.org
 
 For details on how to use this function, see [`get_post_gallery_ids`](https://github.com/Kelderic/featured-galleries/wiki/get_post_gallery_ids) docs.
 
-### Step 2: [Working with Custom Post Types](https://github.com/Kelderic/featured-galleries/wiki/Working-with-Custom-Post-Types)
+### Working with Custom Post Types
 
+By default, Featured Galleries are enabled on Posts and Pages. The plugin comes with a filter, [`fg_post_types`](https://github.com/Kelderic/featured-galleries/wiki/fg_post_types) to allow you to easily integrate featured galleries into any custom post type(s).
 
 ### Optional: [Customizing The MediaManager Modal](https://github.com/Kelderic/featured-galleries/wiki/Customizing-The-MediaManager-Modal)
