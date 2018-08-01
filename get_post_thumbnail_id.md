@@ -17,10 +17,10 @@ The theme is responsible for converting these ID numbers into image URLs, and us
  * Possible Values: Any valid post ID, or null.
 
 * $maxImages:
- * Type: Integer
- * Description: The max number of images to return. If set to -1, all images will be returned.
- * Default Value: -1
- * Possible Values: Any integer from -1 up through infinity.
+  * Type: Integer
+  * Description: The max number of images to return. If set to -1, all images will be returned.
+  * Default Value: -1
+  * Possible Values: Any integer from -1 up through infinity.
 
 * $returnType:
  * Type: String
