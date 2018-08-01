@@ -25,6 +25,7 @@ This filter allows themes to change the array of post types that Featured Galler
         return $postTypes;
 
     }
+
     add_filter('fg_post_types', 'add_featured_galleries_to_books' );
 
 **Example 2:** This example will remove Featured Galleries from regular posts.
