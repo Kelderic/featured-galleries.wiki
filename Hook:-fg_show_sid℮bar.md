@@ -1,6 +1,8 @@
 ### Filter
 
-    add_filter( 'fg_show_sidebar', 'show_featured_galleries_mediamanagermodal_sidebar' );
+```php
+add_filter( 'fg_show_sidebar', 'show_featured_galleries_mediamanagermodal_sidebar' );
+```
 
 ### Description
 
