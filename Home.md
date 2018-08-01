@@ -4,7 +4,7 @@ _Please note, this plugin is **not for end users**. This plugin is meant to them
 
 ### Setup Overview
 
-This plugin handles Featured Galleries in the same way that WordPress handles Featured Images. IE, it handles the backend/admin part of gallery creation, by adding an admin metabox that lets users open the MediaManager and select images. Image IDs are then saved in post metadata. Themes are then responsible for using PHP code to get those image IDs, convert them to image URLs, and display them on the page.
+This plugin handles Featured Galleries in the same way that WordPress handles Featured Images. IE, it handles the backend/admin part of gallery creation by adding an admin metabox that lets users open the MediaManager and select images. Image IDs are then saved in post metadata, and themes are responsible for using PHP code to get those image IDs, convert them to image URLs, and display them on the page.
 
 WordPress comes with [`get_post_thumbnail_id()`](https://developer.wordpress.org/reference/functions/get_post_thumbnail_id/) built-in. Featured Galleries adds [`get_post_gallery_ids`](https://github.com/Kelderic/featured-galleries/wiki/get_post_gallery_ids). As long as it is used on a single post or page template, it doesn't need to be passed any parameters. In that case, by default, it will return a PHP array with the ID's of all images in the post's Featured Gallery. However, you can also customize the returned value to suit your needs, with up to three parameters.
 
