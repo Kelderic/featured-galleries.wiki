@@ -2,7 +2,7 @@ Hi there! Welcome to the Featured Galleries wiki. This wiki is the main source o
 
 _Please note, this plugin is **not for end users**. This plugin is meant to theme developers, or theme setup-ers. Regulars users can add this to an existing site, but you need to understand basic PHP, because this plugin only handles the backend._
 
-### Setup Overview
+## Setup Overview
 
 This plugin handles Featured Galleries in the same way that WordPress handles Featured Images. IE, it handles the backend/admin part of gallery creation by adding an admin metabox that lets users open the MediaManager and select images. Image IDs are then saved in post metadata, and themes are responsible for using PHP code to get those image IDs, convert them to image URLs, and display them on the page.
 
@@ -10,11 +10,11 @@ WordPress comes with [`get_post_thumbnail_id()`](https://developer.wordpress.org
 
 For details on how to use this function, see [`get_post_gallery_ids`](https://github.com/Kelderic/featured-galleries/wiki/get_post_gallery_ids) docs.
 
-### Working with Custom Post Types
+## Working with Custom Post Types
 
 By default, Featured Galleries are enabled on Posts and Pages. The plugin comes with a filter, [`fg_post_types`](https://github.com/Kelderic/featured-galleries/wiki/fg_post_types) to allow you to easily integrate featured galleries into any custom post type(s).
 
-### Customizing the Media Manager Modal
+## Customizing the Media Manager Modal
 
 The media manager modal is the popup modal that opens on the backend/admin page when users want to select images. This modal can be customized. By default, the right "Details" sidebar is hidden. However, you may wish to see it. The plugin comes with a filter, [`fg_show_sidebar`](https://github.com/Kelderic/featured-galleries/wiki/fg_show_sidebar), which will allow you to show the sidebar rather than hide it.
 
