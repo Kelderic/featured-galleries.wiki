@@ -1,6 +1,8 @@
 ### Function
 
-    get_post_gallery_ids( $postID, $maxImages, $returnType );
+```php
+get_post_gallery_ids( $postID, $maxImages, $returnType );
+```
 
 ### Description
 
@@ -35,46 +37,56 @@ The theme is responsible for converting these ID numbers into image URLs, and us
 
 **Example 1:** Set inside the Loop. This returns all images in the Featured Gallery, as an array, then loops through to display each using an HTML `<img>` tag.
 
-    $galleryArray = get_post_gallery_ids();
+```php
+$galleryArray = get_post_gallery_ids();
 
-    foreach ( $galleryArray as $id ) {
+foreach ( $galleryArray as $id ) {
 
-        echo '<img src="' . wp_get_attachment_url( $id ) .'">';
+    echo '<img src="' . wp_get_attachment_url( $id ) .'">';
 
-    }
+}
+```
 
 **Example 2:** Set inside the Loop. This behaves exactly the same as Example 1, it just has all parameters specifically set to their defaults, to demonstrate what is happening.
 
-    $galleryArray = get_post_gallery_ids( null, -1, 'array' );
+```php
+$galleryArray = get_post_gallery_ids( null, -1, 'array' );
 
-    foreach ( $galleryArray as $id ) {
+foreach ( $galleryArray as $id ) {
 
-        echo '<img src="' . wp_get_attachment_url( $id ) .'">';
+    echo '<img src="' . wp_get_attachment_url( $id ) .'">';
 
-    }
+}
+```
 
 **Example 3:** Set inside the Loop. This returns the first two images in the Featured Gallery, as an array, then loops through to display each using an HTML `<img>` tag.
 
-    $galleryArray = get_post_gallery_ids( null, 2 );
+```php
+$galleryArray = get_post_gallery_ids( null, 2 );
 
-    foreach ( $galleryArray as $id ) {
+foreach ( $galleryArray as $id ) {
 
-        echo '<img src="' . wp_get_attachment_url( $id ) .'">';
+    echo '<img src="' . wp_get_attachment_url( $id ) .'">';
 
-    }
+}
+```
 
 **Example 4:** Set outside the Loop. This uses a specified post ID (431) and returns all images in that post's Featured Gallery, as an array, then loops through to display each using an HTML `<img>` tag.
 
-    $galleryArray = get_post_gallery_ids( 431 );
+```php
+$galleryArray = get_post_gallery_ids( 431 );
 
-    foreach ( $galleryArray as $id ) {
+foreach ( $galleryArray as $id ) {
 
-        echo '<img src="' . wp_get_attachment_url( $id ) .'">';
+    echo '<img src="' . wp_get_attachment_url( $id ) .'">';
 
-    }
+}
+```
 
 **Example 5:** Set inside the Loop. This returns all images in the Featured Gallery, as an string, then echos that string to the page. I personally don't see how returning the IDs as a string is useful, but it was requested as a feature a long time ago.
 
-    $galleryString = get_post_gallery_ids( null, -1, 'string' );
+```php
+$galleryString = get_post_gallery_ids( null, -1, 'string' );
 
-    echo $galleryString; // THIS WOULD ECHO SOMETHING LIKE: 34,6422,4364
+echo $galleryString; // THIS WOULD ECHO SOMETHING LIKE: 34,6422,4364
+``
