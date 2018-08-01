@@ -1,6 +1,6 @@
 ### Filter
 
-    add_filter('fg_post_types', 'myprefix_add_featured_galleries_to_ctp' );
+    add_filter('fg_post_types', 'myprefix_change_featured_galleries_post_types' );
 
 ### Description
 
