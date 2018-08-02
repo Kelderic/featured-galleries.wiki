@@ -31,3 +31,11 @@ function myprefix_make_fg_use_legacy_selection_mode( $useLegacySelection ) {
 
 add_filter('fg_use_legacy_selection', 'myprefix_make_fg_use_legacy_selection_mode' );
 ```
+
+**Example 2:** This example accomplishes the exact same thing as Example 1, but is less verbose. It's just another way to write the same thing.
+
+```php
+add_filter('fg_use_legacy_selection', function() {
+    return true;
+});
+```
