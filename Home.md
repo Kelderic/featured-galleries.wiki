@@ -19,3 +19,11 @@ By default, Featured Galleries are enabled on Posts and Pages. The plugin comes 
 The media manager modal is the popup modal that opens on the backend/admin page when users want to select images. This modal can be customized. By default, the right "Details" sidebar is hidden. However, you may wish to see it. The plugin comes with a filter, [`fg_show_sidebar`](https://github.com/Kelderic/featured-galleries/wiki/fg_show_sidebar), which will allow you to show the sidebar rather than hide it.
 
 _Note, this filter only affects the media manager modal for the Featured Galleries metabox. Other metaboxes may call the media manager as well, but those aren't affected by this plugin._
+
+## Changing the Selection Mode
+
+Up until v2.1.0, the Media Manager Modal was set to use the default selection mode. Multiple images can be selected, but it requires holding down the `SHIFT` key or the `COMMAND/CONTROL` key.
+
+In v2.1.0, the default behavior has been changed to use the Gallery selection mode. Clicking on thumbnails adds them to the selection, rather than resetting the selection. The `SHIFT` key and `COMMAND/CONTROL` key is not needed.
+
+Some people may prefer the legacy selection mode. The plugin comes with a filter, [`fg_use_legacy_selection`](https://github.com/Kelderic/featured-galleries/wiki/fg_use_legacy_selection) to allow you to easily switch back.
