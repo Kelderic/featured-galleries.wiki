@@ -1,7 +1,7 @@
 ### Filter
 
 ```php
-add_filter( 'fg_show_sidebar', 'myprefix_show_featured_galleries_mediamanagermodal_sidebar' );
+add_filter( 'fg_show_sidebar', 'myprefix_show_fg_mediamanagermodal_sidebar' );
 ```
 
 ### Description
@@ -23,7 +23,7 @@ This filter allows themes to show, rather than hide, the right sidebar on the me
 **Example 1**: This will cause the details sidebar on the media manager modal to be visible.
 
 ```php
-function myprefix_show_featured_galleries_mediamanagermodal_sidebar( $showSidebar ) {
+function myprefix_show_fg_mediamanagermodal_sidebar( $showSidebar ) {
 
     $showSidebar = true;
 
@@ -31,7 +31,7 @@ function myprefix_show_featured_galleries_mediamanagermodal_sidebar( $showSideba
 
 }
 
-add_filter( 'fg_show_sidebar', 'myprefix_show_featured_galleries_mediamanagermodal_sidebar' );
+add_filter( 'fg_show_sidebar', 'myprefix_show_fg_mediamanagermodal_sidebar' );
 ```
 
 **Example 2:** This example accomplishes the exact same thing as Example 1, but is less verbose. It's just another way to write the same thing.
