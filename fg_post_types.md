@@ -10,7 +10,7 @@ This filter allows themes to change the array of post types that Featured Galler
 
 ### Callback Parameters
 
-* $postTypes:
+* `$postTypes`:
   * Type: Array
   * Description: An array of post types which featured galleries will be enabled on
   * Default Value: `['post','page']`
