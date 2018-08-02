@@ -10,7 +10,7 @@ This filter allows themes to force Featured Galleries to use the legacy selectio
 
 ### Callback Parameters
 
-* $useLegacySelection:
+* `$useLegacySelection`:
   * Type: Boolean
   * Description: A boolean which controls whether Feature Galleries will use the legacy selection mode or not.
   * Default Value: `false`
