@@ -10,13 +10,7 @@ This filter allows themes to show, rather than hide, the right sidebar on the me
 
 ### Callback Parameters
 
-* $postTypes:
-  * Type: Array
-  * Description: An array of post types which featured galleries will be enabled on
-  * Default Value: `['post','page']`
-  * Possible Values: An array with text values. Any text value which isn't a valid post type will be ignored 
-
-* $showSidebar:
+* `$showSidebar`:
 
   * Type: Boolean
   * Description: A boolean which controls whether the right sidebar will be shown in the Media Manager Modal
