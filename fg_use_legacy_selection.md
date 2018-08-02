@@ -6,7 +6,7 @@ add_filter('fg_use_legacy_selection', 'myprefix_make_fg_use_legacy_selection_mod
 
 ### Description
 
-This filter allows themes to force Featured Galleries to use the legacy selection method, where selecting multiple images requires using the `SHIFT` or `COMMAND/CONTROL` keys.
+This filter allows themes to force Featured Galleries to use the legacy selection method, where selecting multiple images requires using the <kbd>SHIFT</kbd> or <kbd>COMMAND/CONTROL</kbd> keys.
 
 ### Callback Parameters
 
@@ -18,7 +18,7 @@ This filter allows themes to force Featured Galleries to use the legacy selectio
 
 ### Examples
 
-**Example 1:** This example force Featured Galleries to use the legacy selection method, where selecting multiple images requires using the `SHIFT` or `COMMAND/CONTROL` keys.
+**Example 1:** This example force Featured Galleries to use the legacy selection method, where selecting multiple images requires using the <kbd>SHIFT</kbd> or <kbd>COMMAND/CONTROL</kbd> keys.
 
 ```php
 function myprefix_make_fg_use_legacy_selection_mode( $useLegacySelection ) {
