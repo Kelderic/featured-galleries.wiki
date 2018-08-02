@@ -12,19 +12,19 @@ The theme is responsible for converting these ID numbers into image URLs, and us
 
 ### Parameters
 
-* $postID:
+* `$postID`:
   * Type: Integer
   * Description: The ID of the post/page that you are loading.
   * Default Value: null (which becomes the post ID of the current Post, if the function is called from inside the Loop)
   * Possible Values: Any valid post ID, or null.
 
-* $maxImages:
+* `$maxImages`:
   * Type: Integer
   * Description: The max number of images to return. If set to -1, all images will be returned.
   * Default Value: -1
   * Possible Values: Any integer from -1 up through infinity.
 
-* $returnType:
+* `$returnType`:
   * Type: String
   * Description: The format of the returned image IDs.
   * Default Value: 'array'
